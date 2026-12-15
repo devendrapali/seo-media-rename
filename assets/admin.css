@@ -1,0 +1,14 @@
+.seomr-wrap .form-table th { width: 220px; }
+.seomr-wrap .seomr-preview code { font-size: 13px; }
+.seomr-wrap .seomr-tokens { margin-top: 10px; max-width: 760px; }
+.seomr-wrap .seomr-tokens summary { cursor: pointer; color: #2271b1; }
+.seomr-wrap .seomr-tokens table { margin-top: 8px; }
+.seomr-wrap .seomr-tokens td:first-child { width: 160px; white-space: nowrap; }
+.seomr-wrap .seomr-checklist label { display: inline-block; min-width: 180px; margin: 0 12px 6px 0; }
+.seomr-wrap .seomr-progress { margin-left: 10px; vertical-align: middle; }
+.seomr-wrap .seomr-results { margin-top: 12px; }
+.seomr-wrap .seomr-results td:first-child { width: 60px; }
+.seomr-wrap .seomr-results td:last-child { width: 30%; }
+.seomr-wrap .seomr-status-renamed td:last-child { color: #00a32a; }
+.seomr-wrap .seomr-status-preview td:last-child { color: #2271b1; }
+.seomr-wrap .seomr-status-error td:last-child { color: #d63638; }
